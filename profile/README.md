@@ -78,6 +78,7 @@ installation is documented for the first published release.
 | [confidential-meter-ingress](https://github.com/AdverserialAI/confidential-meter-ingress) | Optional mTLS ingress for proxy-signed, count-only usage records. **Not used in production**, where the proxy posts signed records directly to billing. | `Go` `mTLS` `Ed25519` `Metering` |
 | [confidential-chat](https://github.com/AdverserialAI/confidential-chat) | The earlier lightweight static browser client. **Not deployed**; superseded by confidential-open-webui. | `Browser` `EHBP` `Receipts` |
 | [cyberseek-transparency](https://github.com/AdverserialAI/cyberseek-transparency) | Independent Python verifier, hash-chained attestation history and deployment files for the production service. The current release is published there as pending: it has not been verified live yet, and the history holds no passing entry. | `Python` `Verifier` `Transparency` |
+| [model-scanner](https://github.com/AdverserialAI/model-scanner) | Layered backdoor, trojan, and supply-chain scanner (L0–L4) for open-weight LLMs: dropper/IoC detection, pickle RCE, ONNX ShadowLogic graph analysis, weight-space diffing, behavioral probing, and automated trigger extraction. *(Private preview)* | `Python` `FastAPI` `Next.js` `ONNX` `LLM Security` |
 
 ## Open-source security agents we maintain
 
